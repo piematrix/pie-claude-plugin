@@ -1,0 +1,19 @@
+{
+  "name": "pie-project-management",
+  "displayName": "Pie Project Management",
+  "version": "1.0.0",
+  "description": "Connect Claude to Pie and plan a complete Pie project or recipe from a short request, using the same planning rules as Pie's Create from AI.",
+  "author": {
+    "name": "PieMatrix Inc.",
+    "url": "https://www.pie.me"
+  },
+  "homepage": "https://www.pie.me",
+  "repository": "https://github.com/piematrix/pie-claude-plugin",
+  "license": "MIT",
+  "keywords": ["pie", "project management", "project planning", "recipes", "tasks"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://my.pie.me/mcp/permissions",
+  "supportUrl": "https://help.pie.me/hc/en-us",
+  "privacyPolicyUrl": "https://www.pie.me/privacy-policy",
+  "termsOfServiceUrl": "https://www.pie.me/terms-of-service"
+}

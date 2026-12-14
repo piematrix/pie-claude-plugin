@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pie": {
+      "type": "http",
+      "url": "https://my.pie.me/mcp"
+    }
+  }
+}
