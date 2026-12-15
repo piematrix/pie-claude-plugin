@@ -1,6 +1,6 @@
 {
-  "name": "pie-project-management",
-  "displayName": "Pie Project Management",
+  "name": "pie-project-management-skills",
+  "displayName": "Pie Project Management Skills",
   "version": "1.0.0",
   "description": "Connect Claude to Pie and plan a complete Pie project or recipe from a short request, using the same planning rules as Pie's Create from AI.",
   "author": {
