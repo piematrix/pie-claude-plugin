@@ -12,7 +12,7 @@
   "license": "MIT",
   "keywords": ["pie", "project management", "project planning", "recipes", "tasks"],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://my.pie.me/mcp/permissions",
+  "documentationUrl": "https://help.pie.me/hc/en-us/articles/45816539895191-Add-the-Pie-skills-to-your-AI-assistant",
   "supportUrl": "https://help.pie.me/hc/en-us",
   "privacyPolicyUrl": "https://www.pie.me/privacy-policy",
   "termsOfServiceUrl": "https://www.pie.me/terms-of-service"
