@@ -11,7 +11,7 @@
   "repository": "https://github.com/piematrix/pie-claude-plugin",
   "license": "MIT",
   "keywords": ["pie", "project management", "project planning", "recipes", "tasks"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://my.pie.me/mcp/permissions",
   "supportUrl": "https://help.pie.me/hc/en-us",
   "privacyPolicyUrl": "https://www.pie.me/privacy-policy",
