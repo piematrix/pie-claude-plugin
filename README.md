@@ -1,4 +1,4 @@
-# Pie Project Management Skills for Claude
+# Pie Project Management (connector + skills) for Claude
 
 This plugin connects Claude to [Pie](https://www.pie.me), the project management
 app from PieMatrix, and teaches Claude to plan a whole Pie project or recipe (a
